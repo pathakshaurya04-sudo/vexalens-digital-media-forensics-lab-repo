@@ -1,0 +1,39 @@
+{
+  "file_name": "photo.jpg.JPG",
+  "file_path": "photo.jpg.JPG",
+  "file_size_bytes": 3601914,
+  "verdict": "Not detected",
+  "tools": [],
+  "evidence_list": [],
+  "checks_skipped": [],
+  "check_details": {
+    "check_a_metadata": {
+      "found": false,
+      "tools": [],
+      "evidence": []
+    },
+    "check_b_c2pa": {
+      "manifest_found": false,
+      "signer": null,
+      "claim_generator": null,
+      "actions": [],
+      "evidence": [],
+      "skipped": false,
+      "skip_reason": null
+    },
+    "check_c_invisible_watermark": {
+      "found": false,
+      "decoded_payload": null,
+      "evidence": [],
+      "synthid_note": "Google SynthID cannot be checked offline because only Google's own detector can read it. Never claim Gemini was used from the pixels alone.",
+      "skipped": false,
+      "skip_reason": null
+    },
+    "check_d_filename": {
+      "found": false,
+      "tools": [],
+      "evidence": []
+    }
+  },
+  "disclaimer": "No AI trace found. Metadata may have been removed by a screenshot, re-save, or social media upload, so this does not prove the image is real."
+}
